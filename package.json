@@ -1,0 +1,37 @@
+{
+  "name": "opencode-project-filesystem-plugin",
+  "version": "0.1.0",
+  "description": "A JetBrains-style project tree and session diff panel for OpenCode Desktop.",
+  "type": "module",
+  "exports": {
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "check": "tsc --noEmit",
+    "format": "prettier --write src package.json tsconfig.json vite.config.ts README.md",
+    "format:check": "prettier --check src package.json tsconfig.json vite.config.ts README.md",
+    "prepack": "npm run check && npm run build"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.4.4",
+    "diff": "^8.0.3",
+    "effect": "4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "prettier": "^3.7.0",
+    "solid-js": "^1.9.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  },
+  "engines": {
+    "node": ">=22.20.0"
+  }
+}
