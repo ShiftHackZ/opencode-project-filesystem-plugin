@@ -3,6 +3,14 @@
 Browse project files and review what changed during an OpenCode Desktop session.
 The read-only sidebar is inspired by the Project and Commit views in JetBrains IDEs.
 
+## Quick install
+
+For OpenCode Desktop V2, install the plugin from [npm](https://www.npmjs.com/package/@morozinc/opencode-project-filesystem-plugin):
+
+```sh
+opencode plugin add @morozinc/opencode-project-filesystem-plugin
+```
+
 ## Usage
 
 Open **Project filesystem** from the session side panel’s **+** menu or run
@@ -32,7 +40,7 @@ Restarting or reloading the plugin clears them. The change list skips `.git`
 metadata and `node_modules`. Binary files and files beyond the text preview
 limit are listed without a full text preview.
 
-## Install locally
+## Build from source
 
 Run `npm ci` and `npm run build` from the plugin directory. Add its absolute
 path to `plugins` in your global OpenCode `opencode.json(c)`.

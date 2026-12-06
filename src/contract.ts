@@ -1,7 +1,6 @@
 import { Ipc } from "@opencode/plugin/gui";
 import { Schema } from "effect";
-
-export const pluginId = "opencode-project-filesystem-plugin";
+import { pluginId } from "./plugin-id";
 
 const sessionScope = Schema.Struct({
   sessionId: Schema.String,

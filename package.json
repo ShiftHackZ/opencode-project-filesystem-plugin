@@ -1,14 +1,27 @@
 {
-  "name": "opencode-project-filesystem-plugin",
+  "name": "@morozinc/opencode-project-filesystem-plugin",
   "version": "0.1.0",
+  "license": "MIT",
+  "repository": "git+https://github.com/ShiftHackZ/opencode-project-filesystem-plugin.git",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "filesystem"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "description": "A JetBrains-style project tree and session diff panel for OpenCode Desktop.",
   "type": "module",
   "exports": {
+    ".": "./src/index.ts",
     "./gui-experimental": "./dist/gui-experimental.cjs"
   },
   "files": [
     "dist",
     "src",
+    "docs/screenshots",
     "README.md"
   ],
   "scripts": {
