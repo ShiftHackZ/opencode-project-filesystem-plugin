@@ -5,11 +5,14 @@ The read-only sidebar is inspired by the Project and Commit views in JetBrains I
 
 ## Quick install
 
-For OpenCode Desktop V2, install the plugin from [npm](https://www.npmjs.com/package/@morozinc/opencode-project-filesystem-plugin):
+For OpenCode Desktop 2.6.4, install the Rune version from [npm](https://www.npmjs.com/package/@morozinc/opencode-project-filesystem-plugin):
 
 ```sh
-opencode plugin add @morozinc/opencode-project-filesystem-plugin
+opencode plugin add @morozinc/opencode-project-filesystem-plugin@0.2.0
 ```
+
+Enable **Project filesystem** when prompted. The Rune UI uses `server-rpc`
+for read-only comparisons.
 
 ## Usage
 
@@ -35,8 +38,8 @@ edits are part of that baseline. Later changes show up whether they came from
 OpenCode or another editor. Commit mode works in Git repositories, plain
 folders, and projects with nested repositories.
 
-OpenCode Desktop keeps the last eight tracked session workspaces in memory.
-Restarting or reloading the plugin clears them. The change list skips `.git`
+The local server plugin keeps the last eight tracked session workspaces in
+memory. Reloading the server plugin clears them. The change list skips `.git`
 metadata and `node_modules`. Binary files and files beyond the text preview
 limit are listed without a full text preview.
 
